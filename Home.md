@@ -5,7 +5,8 @@ RFSOC-AMC is general purpose platform for SDR, radar and quantum applications
 * 2 AFE modules with i.e. up/down converters, based on FMC mechanics, connector and panel. PCB is longer to offer more space.
 * RTM compatible with RTM-SFP-QSFP, Sayma RTM
 * AMC FatPipe1/FatPipe2 support for DRTIO and PCIe
-* Clock recovery White Rabbit-type + Xilinx RFSOC devkit-style ADC/DAC clock generation
+* compatible with companion board - [Metlino](https://github.com/sinara-hw/Metlino/wiki) which provides sub-ns timing and real-time control of all AMC modules. It can sit in the second MCH slot while the first is used for PCIe hub.
+* Clock recovery DRTIO and White Rabbit-type + Xilinx RFSOC devkit-style ADC/DAC clock generation
 * External 100/125MHz clock input, other frequencies possible
 * 2x 64bit PL-DDR4 (2x8GB)
 * 1x64bit PS-DDR4 (8GB)
