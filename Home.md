@@ -1,10 +1,31 @@
-RFSOC-AMC is general purpose platform for following applciations:
-- 8-channel wide band MIMO SDR 
-- superconducting qubit readout, up to 96 channels per MTCA chassis
-- ion-trap qubit control
+RFSOC-AMC is general purpose platform for SDR, radar and quantum applications
+* AMC form factor with optional Rear Transition Module
+* 8 channel ADC, 4GS/s (4 channel mode), 2GS/s (8 channel mode). 5GS/s coming soon.
+* 8 channel DAC, 6GS/s, 10GS/s coming soon.
+* 2 AFE modules with i.e. up/down converters
+* RTM compatible with RTM-SFP-QSFP, Sayma RTM
+* AMC FatPipe1/FatPipe2 support for DRTIO and PCIe
+* Clock recovery White Rabbit-type + Xilinx RFSOC devkit-style ADC/DAC clock generation
+* External 100/125MHz clock input, other frequencies possible
+* 2x 64bit PL-DDR4 (2x8GB)
+* 1x64bit PS-DDR4 (8GB)
+* 8-channel AWG, 4Gs/s on all channels, limited by memory depth
+* Power supplies based on low EMI uModules
+* Dedicated timing FPGA for deterministic AFE control (RF switches, gain changes, phase calibration). It can run WR node or DRTIO.
+* Round-trip delay of ADC – logics- DMA – logics – DAC <120ns
+* Power consumption ~10W idle, ADCs and DACs running full speed.
+* Up-to 96 channel AWG/SDR system in single 19” MTCA chassis
+
  
 The module is very versatile due to user-defined front-end modules.
 Additional connectivity is maintained using the optional RTM module with QSFP28 connectors where 100G Ethernet can be used.
+
+Versatile AFE modules for:
+* S-band radio with direct digital IQ modulation/demodulation
+* X-band radio with classical IQ up/down-converter
+* Ion Trap RF chain with time synced RF switches
+* DC-coupled SC topological qubit readout
+
 
 ![](https://user-images.githubusercontent.com/4325054/48163943-63854f00-e2e1-11e8-9919-fd00ffd59d13.png)
 ![](https://user-images.githubusercontent.com/4325054/48164159-00e08300-e2e2-11e8-972f-7197722f85fd.png)
