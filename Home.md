@@ -25,7 +25,7 @@ Versatile AFE modules for:
 * S-band radio with direct digital IQ modulation/demodulation
 * X-band radio with classical IQ up/down-converter
 * Ion Trap RF chain with time synced RF switches
-* DC-coupled SC topological qubit readout
+* DC-coupled SC  qubit readout
 
 
 ![](https://github.com/sinara-hw/RFSOC-AMC/blob/master/DOC/front-top.png)
