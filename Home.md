@@ -2,7 +2,7 @@ RFSOC-AMC is general purpose platform for SDR, radar and quantum applications
 * AMC form factor with optional Rear Transition Module
 * 8 channel ADC, 4GS/s (4 channel mode), 2GS/s (8 channel mode). 5GS/s coming soon.
 * 8 channel DAC, 6GS/s, 10GS/s coming soon.
-* 2 AFE modules with i.e. up/down converters
+* 2 AFE modules with i.e. up/down converters, based on FMC mechanics, connector and panel. PCB is longer to offer more space.
 * RTM compatible with RTM-SFP-QSFP, Sayma RTM
 * AMC FatPipe1/FatPipe2 support for DRTIO and PCIe
 * Clock recovery White Rabbit-type + Xilinx RFSOC devkit-style ADC/DAC clock generation
@@ -27,5 +27,6 @@ Versatile AFE modules for:
 * DC-coupled SC topological qubit readout
 
 
-![](https://user-images.githubusercontent.com/4325054/48163943-63854f00-e2e1-11e8-9919-fd00ffd59d13.png)
-![](https://user-images.githubusercontent.com/4325054/48164159-00e08300-e2e2-11e8-972f-7197722f85fd.png)
+![](https://github.com/sinara-hw/RFSOC-AMC/blob/master/DOC/front-top.png)
+![](https://github.com/sinara-hw/RFSOC-AMC/blob/master/DOC/top.png)
+![](https://github.com/sinara-hw/RFSOC-AMC/blob/master/DOC/mezzanine.png)
