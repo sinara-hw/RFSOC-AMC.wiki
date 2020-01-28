@@ -16,6 +16,7 @@ RFSOC-AMC is general purpose platform for SDR, radar and quantum applications
 * Round-trip delay of ADC – logics- DMA – logics – DAC <120ns
 * Power consumption ~10W idle, ADCs and DACs running full speed.
 * Up-to 96 channel AWG/SDR system in single 19” MTCA chassis
+* Low latency AMC-to-AMC link
 
  
 The module is very versatile due to user-defined front-end modules.
