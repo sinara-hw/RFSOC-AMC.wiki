@@ -29,6 +29,6 @@ Versatile AFE modules for:
 * DC-coupled SC  qubit readout
 
 
-![](https://github.com/sinara-hw/RFSOC-AMC/blob/master/DOC/front-top.png)
-![](https://github.com/sinara-hw/RFSOC-AMC/blob/master/DOC/top.png)
-![](https://github.com/sinara-hw/RFSOC-AMC/blob/master/DOC/mezzanine.png)
+![](https://user-images.githubusercontent.com/4325054/135908019-7bdeafe4-71b1-45be-ab75-d9a1e6ec7b2f.png)
+![](https://user-images.githubusercontent.com/4325054/135908054-3669ae6c-53d3-4f4a-9b32-0d2e6696d907.png)
+![](https://user-images.githubusercontent.com/4325054/135908657-6f0da8e0-2a2f-4508-b673-57585f3a22e1.png)
